@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width,intial-scale=1.0" />
+    <title>QUIZ WEBSITE</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="main">
+      <header class="header">
+        <a href="#" class="logo">QUIZ.</a>
+        <nav class="navbar">
+          <a href="#" id="homeBtn">Home</a>
+          <a href="#" id="aboutBtn">About</a>
+          <a href="#" id="contactBtn">Contact</a>
+        </nav>
+      </header>
+      <div class="container">
+        <section class="quiz-section">
+          <div class="quiz-box">
+            <h1>Quiz</h1>
+            <div class="quiz-header">
+              <span>Quiz Website tutorials</span>
+              <span class="header-score">Score: 0</span>
+              <span class="timer" id="timer">Time: 00:30</span>
+            </div>
+            <h2 class="question-text">What does HTML stand for?</h2>
+            <div class="option-list">
+              <!--<div class="option">
+                       <span>A.Hyper Type Multi Language</span>
+                       </div>
+                       <div class="option">
+                       <span>B.Hyper Text Multiple Language</span>
+                       </div>
+                       <div class="option">
+                       <span>C.Hyper Text Markup Language</span>
+                       </div>
+                       <div class="option">
+                       <span>D.Home Text Multi Language </span>
+                       </div> -->
+            </div>
+
+            <div class="quiz-footer">
+              <span class="question-total">1 of 5 questions</span>
+              <button class="prev-btn">Previous</button>
+              <button class="next-btn">Next</button>
+              <button class="submit-btn" style="display: none">Submit</button>
+            </div>
+          </div>
+        </section>
+        <div class="result-box" style="display: none">
+          <h2>Quiz Completed!</h2>
+          <p class="final-score"></p>
+          <button class="restart-btn">Try Again</button>
+          <button class="home-btn" onclick="location.href='index.html'">
+            Go to Home
+          </button>
+        </div>
+
+        <section class="home">
+          <div class="home-content">
+            <h1>Quiz Website</h1>
+            <p>
+              Welcome to QuizMaster, your ultimate destination to test your
+              knowledge and challenge yourself!Get started now and see how much
+              you really know!
+            </p>
+            <button class="start-btn">Start quiz</button>
+          </div>
+        </section>
+        <section class="about-section">
+          <button class="section-close-btn" id="aboutCloseBtn">×</button>
+          <div class="about-content">
+            <h1>About QuizMaster</h1>
+            <p>
+              Welcome to QuizMaster, where knowledge meets excitement! We're
+              dedicated to making learning fun and interactive through our
+              carefully crafted quizzes.
+            </p>
+            <ul>
+              <li>🎯 Dynamic and engaging quizzes across various topics</li>
+              <li>⏱️ Time-based challenges to test your quick thinking</li>
+              <li>📊 Instant feedback and detailed score tracking</li>
+              <li>🎮 Interactive and user-friendly interface</li>
+              <li>🔄 Practice mode for continuous improvement</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="contact-section">
+          <button class="section-close-btn" id="contactCloseBtn">×</button>
+          <div class="contact-content">
+            <h1>Contact Us</h1>
+            <p>Have questions or suggestions? We'd love to hear from you!</p>
+            <form class="contact-form">
+              <input type="text" placeholder="Your Name" required />
+              <input type="email" placeholder="Your Email" required />
+              <textarea placeholder="Your Message" rows="5" required></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+    <div class="popup-info">
+      <h2>Quiz Guide</h2>
+      <span class="info">1.There will be 5 questions given</span>
+      <span class="info">2.There will be options given</span>
+      <span class="info">3.30 seconds for each question</span>
+      <span class="info">4.can attend any number of times</span>
+      <div class="btn-group">
+        <button class="info-btn exit-btn">Exit quiz</button>
+        <a href="#" class="info-btn continue-btn">Continue</a>
+      </div>
+    </div>
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
